@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: ds_service
+Version: 1.0
+Requires-Dist: Flask==3.1.2
+Requires-Dist: kafka_python==2.3.0
+Requires-Dist: langchain_core==1.2.5
+Requires-Dist: langchain_mistralai==1.1.1
+Requires-Dist: langchain_openai==1.1.6
+Requires-Dist: pydantic==2.12.5
+Requires-Dist: python-dotenv==1.2.1
+Dynamic: requires-dist
